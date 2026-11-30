@@ -64,13 +64,13 @@
 
 ━━ COMMITS · LAST 7 DAYS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  Mon 23 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Tue 24 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Wed 25 Nov         1 commit   █████████████████████████
   Thu 26 Nov         1 commit   █████████████████████████
   Fri 27 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Sat 28 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Sun 29 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
+  Mon 30 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ━━ WHEN I SHIP · LAST 30 DAYS · PARIS TIME ━━━━━━━━━━━━━━━━━━━━━
 
@@ -84,12 +84,12 @@
 ━━ LATEST ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
   ▸ pushed 1 commit to GreLines                       3 d ago
-  ▸ pushed 1 commit to GreLines                       3 d ago
+  ▸ pushed 1 commit to GreLines                       4 d ago
   ▸ pushed 1 commit to GreLines                      23 d ago
   ▸ pushed 1 commit to GreLines                      28 d ago
   ▸ pushed 1 commit to GreLines                      28 d ago
 
-  last sync 29 Nov 2026 · 20:28 (Paris) · refreshed by a GitHub Action
+  last sync 30 Nov 2026 · 02:31 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
