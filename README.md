@@ -75,8 +75,8 @@
 ━━ WHEN I SHIP · LAST 30 DAYS · PARIS TIME ━━━━━━━━━━━━━━━━━━━━━
 
   Morning           0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-  Daytime           4 commits   ████████████████████░░░░░   80.00 %
-  Evening            1 commit   █████░░░░░░░░░░░░░░░░░░░░   20.00 %
+  Daytime           2 commits   ████████████████▒░░░░░░░░   66.67 %
+  Evening            1 commit   ████████░░░░░░░░░░░░░░░░░   33.33 %
   Night             0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
   → mostly a early bird
@@ -85,11 +85,11 @@
 
   ▸ pushed 1 commit to GreLines                       4 d ago
   ▸ pushed 1 commit to GreLines                       5 d ago
-  ▸ pushed 1 commit to GreLines                      24 d ago
-  ▸ pushed 1 commit to GreLines                      29 d ago
-  ▸ pushed 1 commit to GreLines                      29 d ago
+  ▸ pushed 1 commit to GreLines                      25 d ago
+  ▸ pushed 1 commit to GreLines                      30 d ago
+  ▸ pushed 1 commit to GreLines                      30 d ago
 
-  last sync 01 Dec 2026 · 00:56 (Paris) · refreshed by a GitHub Action
+  last sync 01 Dec 2026 · 15:42 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
