@@ -64,13 +64,13 @@
 
 ━━ COMMITS · LAST 7 DAYS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  Wed 25 Nov         1 commit   █████████████████████████
   Thu 26 Nov         1 commit   █████████████████████████
   Fri 27 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Sat 28 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Sun 29 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Mon 30 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Tue 01 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
+  Wed 02 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ━━ WHEN I SHIP · LAST 30 DAYS · PARIS TIME ━━━━━━━━━━━━━━━━━━━━━
 
@@ -83,13 +83,13 @@
 
 ━━ LATEST ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  ▸ pushed 1 commit to GreLines                       4 d ago
   ▸ pushed 1 commit to GreLines                       5 d ago
-  ▸ pushed 1 commit to GreLines                      25 d ago
+  ▸ pushed 1 commit to GreLines                       6 d ago
+  ▸ pushed 1 commit to GreLines                      26 d ago
   ▸ pushed 1 commit to GreLines                      30 d ago
   ▸ pushed 1 commit to GreLines                      30 d ago
 
-  last sync 01 Dec 2026 · 15:42 (Paris) · refreshed by a GitHub Action
+  last sync 02 Dec 2026 · 13:50 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
