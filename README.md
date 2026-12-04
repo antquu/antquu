@@ -51,7 +51,7 @@
 ```txt
 ━━ NUMBERS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  repos ▸ 9   stars ▸ 13   followers ▸ 3   commits 2026 ▸ 174
+  repos ▸ 9   stars ▸ 14   followers ▸ 3   commits 2026 ▸ 174
 
 ━━ LANGUAGES · ALL REPOSITORIES ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -83,11 +83,11 @@
 
 ━━ LATEST ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  ▸ pushed 1 commit to GreLines                       7 d ago
   ▸ pushed 1 commit to GreLines                       8 d ago
-  ▸ pushed 1 commit to GreLines                      27 d ago
+  ▸ pushed 1 commit to GreLines                       8 d ago
+  ▸ pushed 1 commit to GreLines                      28 d ago
 
-  last sync 04 Dec 2026 · 09:50 (Paris) · refreshed by a GitHub Action
+  last sync 04 Dec 2026 · 18:40 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
