@@ -51,43 +51,44 @@
 ```txt
 ━━ NUMBERS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  repos ▸ 9   stars ▸ 14   followers ▸ 3   commits 2026 ▸ 174
+  repos ▸ 9   stars ▸ 14   followers ▸ 3   commits 2026 ▸ 175
 
 ━━ LANGUAGES · ALL REPOSITORIES ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  TypeScript           3.0 MB   ███████████████████▓░░░░░   79.72 %
-  JavaScript         241.2 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   06.23 %
-  CSS                237.8 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   06.14 %
-  PLpgSQL            146.2 KB   ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.77 %
-  HTML               114.0 KB   ▒░░░░░░░░░░░░░░░░░░░░░░░░   02.94 %
+  TypeScript           3.0 MB   ███████████████████▒░░░░░   78.89 %
+  JavaScript         276.0 KB   █▓░░░░░░░░░░░░░░░░░░░░░░░   07.05 %
+  CSS                240.1 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   06.13 %
+  PLpgSQL            146.2 KB   ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.73 %
+  HTML               117.5 KB   ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.00 %
   Go                  29.2 KB   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 %
 
 ━━ COMMITS · LAST 7 DAYS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  Sat 28 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Sun 29 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Mon 30 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Tue 01 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Wed 02 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Thu 03 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
-  Fri 04 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
+  Fri 04 Dec         1 commit   █████████████████████████
+  Sat 05 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ━━ WHEN I SHIP · LAST 30 DAYS · PARIS TIME ━━━━━━━━━━━━━━━━━━━━━
 
   Morning           0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-  Daytime           2 commits   ████████████████▒░░░░░░░░   66.67 %
-  Evening            1 commit   ████████░░░░░░░░░░░░░░░░░   33.33 %
+  Daytime           2 commits   ████████████▒░░░░░░░░░░░░   50.00 %
+  Evening           2 commits   ████████████▒░░░░░░░░░░░░   50.00 %
   Night             0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
   → mostly a early bird
 
 ━━ LATEST ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+  ▸ pushed 1 commit to Imageshack                     5 h ago
   ▸ pushed 1 commit to GreLines                       8 d ago
-  ▸ pushed 1 commit to GreLines                       8 d ago
+  ▸ pushed 1 commit to GreLines                       9 d ago
   ▸ pushed 1 commit to GreLines                      28 d ago
 
-  last sync 04 Dec 2026 · 18:40 (Paris) · refreshed by a GitHub Action
+  last sync 05 Dec 2026 · 01:33 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
