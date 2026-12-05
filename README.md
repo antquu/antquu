@@ -51,26 +51,26 @@
 ```txt
 ━━ NUMBERS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  repos ▸ 9   stars ▸ 14   followers ▸ 3   commits 2026 ▸ 175
+  repos ▸ 9   stars ▸ 14   followers ▸ 3   commits 2026 ▸ 176
 
 ━━ LANGUAGES · ALL REPOSITORIES ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  TypeScript           3.0 MB   ███████████████████▒░░░░░   78.89 %
-  JavaScript         276.0 KB   █▓░░░░░░░░░░░░░░░░░░░░░░░   07.05 %
-  CSS                240.1 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   06.13 %
-  PLpgSQL            146.2 KB   ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.73 %
-  HTML               117.5 KB   ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.00 %
-  Go                  29.2 KB   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 %
+  TypeScript           3.2 MB   ████████████████████░░░░░   80.40 %
+  JavaScript         276.6 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   06.85 %
+  CSS                241.3 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.98 %
+  HTML               115.5 KB   ▒░░░░░░░░░░░░░░░░░░░░░░░░   02.86 %
+  PLpgSQL            111.5 KB   ▒░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
+  Go                  29.2 KB   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 %
 
 ━━ COMMITS · LAST 7 DAYS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  Sun 29 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Mon 30 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Tue 01 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Wed 02 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Thu 03 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Fri 04 Dec         1 commit   █████████████████████████
   Sat 05 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
+  Sun 06 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ━━ WHEN I SHIP · LAST 30 DAYS · PARIS TIME ━━━━━━━━━━━━━━━━━━━━━
 
@@ -83,12 +83,12 @@
 
 ━━ LATEST ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  ▸ pushed 1 commit to Imageshack                    22 h ago
+  ▸ pushed 1 commit to Imageshack                     1 d ago
   ▸ pushed 1 commit to GreLines                       9 d ago
-  ▸ pushed 1 commit to GreLines                       9 d ago
+  ▸ pushed 1 commit to GreLines                      10 d ago
   ▸ pushed 1 commit to GreLines                      29 d ago
 
-  last sync 05 Dec 2026 · 18:42 (Paris) · refreshed by a GitHub Action
+  last sync 06 Dec 2026 · 00:45 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
