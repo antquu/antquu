@@ -64,13 +64,13 @@
 
 ━━ COMMITS · LAST 7 DAYS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  Mon 30 Nov        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Tue 01 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Wed 02 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Thu 03 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Fri 04 Dec         1 commit   █████████████████████████
   Sat 05 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Sun 06 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
+  Mon 07 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ━━ WHEN I SHIP · LAST 30 DAYS · PARIS TIME ━━━━━━━━━━━━━━━━━━━━━
 
@@ -86,9 +86,8 @@
   ▸ pushed 1 commit to Imageshack                     2 d ago
   ▸ pushed 1 commit to GreLines                      10 d ago
   ▸ pushed 1 commit to GreLines                      11 d ago
-  ▸ pushed 1 commit to GreLines                      30 d ago
 
-  last sync 06 Dec 2026 · 23:25 (Paris) · refreshed by a GitHub Action
+  last sync 07 Dec 2026 · 04:42 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
