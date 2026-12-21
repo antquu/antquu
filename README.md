@@ -98,4 +98,3 @@
   <a href="https://x.com/antquu_">x @antquu_</a> ·
   discord @antlevrai
 </p>
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=antquu&theme=2)](https://git-wrapped.com/profiles/antquu?theme=2)
