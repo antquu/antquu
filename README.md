@@ -55,12 +55,12 @@
 
 ━━ LANGUAGES · ALL REPOSITORIES ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  TypeScript           3.2 MB   ████████████████████░░░░░   80.32 %
-  JavaScript         279.5 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   06.91 %
-  CSS                241.3 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.97 %
-  HTML               117.0 KB   ▒░░░░░░░░░░░░░░░░░░░░░░░░   02.89 %
-  PLpgSQL            111.5 KB   ▒░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
-  Go                  29.2 KB   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 %
+  TypeScript           3.2 MB   ████████████████████░░░░░   80.49 %
+  JavaScript         284.1 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   06.92 %
+  CSS                241.3 KB   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.88 %
+  HTML               117.0 KB   ▒░░░░░░░░░░░░░░░░░░░░░░░░   02.85 %
+  PLpgSQL            111.5 KB   ▒░░░░░░░░░░░░░░░░░░░░░░░░   02.72 %
+  Go                  29.2 KB   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 %
 
 ━━ COMMITS · LAST 7 DAYS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -83,12 +83,12 @@
 
 ━━ LATEST ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  ▸ pushed 1 commit to GreLines                      16 d ago
-  ▸ pushed 1 commit to Imageshack                    17 d ago
-  ▸ pushed 1 commit to GreLines                      25 d ago
+  ▸ pushed 1 commit to GreLines                      17 d ago
+  ▸ pushed 1 commit to Imageshack                    18 d ago
+  ▸ pushed 1 commit to GreLines                      26 d ago
   ▸ pushed 1 commit to GreLines                      26 d ago
 
-  last sync 22 Dec 2026 · 00:59 (Paris) · refreshed by a GitHub Action
+  last sync 22 Dec 2026 · 21:29 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
