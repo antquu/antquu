@@ -64,19 +64,19 @@
 
 ━━ COMMITS · LAST 7 DAYS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  Sat 19 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Sun 20 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Mon 21 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Tue 22 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Wed 23 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Thu 24 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
   Fri 25 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
+  Sat 26 Dec        0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ━━ WHEN I SHIP · LAST 30 DAYS · PARIS TIME ━━━━━━━━━━━━━━━━━━━━━
 
   Morning           0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-  Daytime            1 commit   ██████░░░░░░░░░░░░░░░░░░░   25.00 %
-  Evening           3 commits   ██████████████████▓░░░░░░   75.00 %
+  Daytime            1 commit   ████████░░░░░░░░░░░░░░░░░   33.33 %
+  Evening           2 commits   ████████████████▒░░░░░░░░   66.67 %
   Night             0 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
   → mostly a night owl
@@ -86,9 +86,9 @@
   ▸ pushed 1 commit to GreLines                      20 d ago
   ▸ pushed 1 commit to Imageshack                    21 d ago
   ▸ pushed 1 commit to GreLines                      29 d ago
-  ▸ pushed 1 commit to GreLines                      29 d ago
+  ▸ pushed 1 commit to GreLines                      30 d ago
 
-  last sync 25 Dec 2026 · 21:28 (Paris) · refreshed by a GitHub Action
+  last sync 26 Dec 2026 · 01:26 (Paris) · refreshed by a GitHub Action
 ```
 <!--LIVE:END-->
 
